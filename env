@@ -1,6 +1,1 @@
-SUPABASE_PROJECT_ID="nucmyvthxliwrtgnfqls"
-SUPABASE_PUBLISHABLE_KEY="sb_publishable_PF2KICtfr5ooYsZzEoHSMA_wn9BKIsW"
-SUPABASE_URL="https://nucmyvthxliwrtgnfqls.supabase.co"
-VITE_SUPABASE_PROJECT_ID="nucmyvthxliwrtgnfqls"
-VITE_SUPABASE_PUBLISHABLE_KEY="sb_publishable_PF2KICtfr5ooYsZzEoHSMA_wn9BKIsW"
-VITE_SUPABASE_URL="https://nucmyvthxliwrtgnfqls.supabase.co"
+env

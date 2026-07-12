@@ -1,6 +1,6 @@
+.prettierrc
 {
-  "printWidth": 100,
   "semi": true,
-  "singleQuote": false,
-  "trailingComma": "all"
+  "singleQuote": true,
+  "tabWidth": 2
 }

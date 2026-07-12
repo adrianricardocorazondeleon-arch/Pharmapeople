@@ -1,8 +1,5 @@
-node_modules
+.prettierignore
+node_modules/
+build
 dist
-.output
-.vinxi
-pnpm-lock.yaml
-package-lock.json
-bun.lock
-routeTree.gen.ts
+.DS_Store

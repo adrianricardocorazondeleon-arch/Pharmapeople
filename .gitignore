@@ -1,33 +1,26 @@
-# Logs
+.gitignore
+node_modules/
+/dist
+/build
+/.env
+/.DS_Store
+
+# lock files
+package-lock.json
+bun.lock
+
+# local env
+.env.local
+.env.*.local
+
+# logs
 logs
 *.log
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-.output
-.vinxi
-.tanstack/**
-.nitro
-*.local
-
-# Wrangler / Cloudflare
-.wrangler/
-.dev.vars
-
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
+# other
+.vscode
 .idea
-.DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
-.workspace
+
